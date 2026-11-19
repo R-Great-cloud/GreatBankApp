@@ -5,7 +5,7 @@ using Microsoft.Data.SqlClient;
 
 class Program
 {
-    static void Main(string[] args)
+    static async Task Main(string[] args)
     {
         int choice = -1;
         while (choice != 0)
@@ -33,27 +33,27 @@ class Program
             switch (choice)
             {
                 case 1:
-                    CustomerService.ViewAllCustomers();
+                    await CustomerService.ViewAllCustomersAsync();
                     break;
 
                 case 2:
-                    CustomerService.SearchCustomersById();
+                    await CustomerService.SearchCustomerByIdAsync();
                     break;
 
                 case 3:
-                    CustomerService.AddCustomer();
+                    await CustomerService.AddCustomerAsync();
                     break;
 
                 case 4:
-                    CustomerService.UpdateCustomerCity();
+                    await CustomerService.UpdateCustomerCityAsync();
                     break;
 
                 case 5:
-                    CustomerService.DeleteCustomer();
+                    await CustomerService.DeleteCustomerAsync();
                     break;
 
                 case 6:
-                     CustomerService.SearchCustomersByCity();
+                     await CustomerService.SearchCustomerByCityAsync();
                     break;
 
                 case 0:
