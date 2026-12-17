@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GreatBank.Tests/GreatBank.Tests.csproj" />
+  <Project Path="GreatBankApi/GreatBankApi.csproj" />
+  <Project Path="GreatBankApp/GreatBankApp.csproj" />
+</Solution>

@@ -1,0 +1,6 @@
+@GreatBankApi_HostAddress = http://localhost:5258
+
+GET {{GreatBankApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
